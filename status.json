@@ -1,12 +1,12 @@
 {
-  "round": 64,
+  "round": 41,
   "universe": 2934,
   "complete": 196,
   "delistedOrShort": 195,
   "missing": 2738,
   "coveragePercent": 6.68,
-  "calendarLast": "2026-12-09",
-  "updatedAt": "2026-12-10T10:41:32+08:00",
+  "calendarLast": "2026-12-10",
+  "updatedAt": "2026-12-10T16:37:36+08:00",
   "marketWide": {
     "ok": false,
     "error": "FetchFailed: all tokens rejected"
