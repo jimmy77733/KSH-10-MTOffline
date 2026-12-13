@@ -1,8 +1,8 @@
 {
-  "version": "20261213-1214",
-  "generatedAt": "2026-12-13T12:14:17+08:00",
+  "version": "20261214-0132",
+  "generatedAt": "2026-12-14T01:32:44+08:00",
   "totalEntries": 3360,
-  "totalMetricsBytes": 518295697,
+  "totalMetricsBytes": 518295678,
   "bundleZip": "mt_offline_bundle.zip",
   "entries": [
     {
@@ -16953,7 +16953,7 @@
       "id": "AMAT",
       "latestDate": "2026-12-11",
       "path": "metrics/AMAT.json",
-      "bytes": 71327
+      "bytes": 71323
     },
     {
       "id": "AMCR",
@@ -16977,13 +16977,13 @@
       "id": "AMGN",
       "latestDate": "2026-12-11",
       "path": "metrics/AMGN.json",
-      "bytes": 71212
+      "bytes": 71211
     },
     {
       "id": "AMT",
       "latestDate": "2026-12-11",
       "path": "metrics/AMT.json",
-      "bytes": 71224
+      "bytes": 71223
     },
     {
       "id": "AMZN",
@@ -17007,7 +17007,7 @@
       "id": "AON",
       "latestDate": "2026-12-11",
       "path": "metrics/AON.json",
-      "bytes": 71018
+      "bytes": 71015
     },
     {
       "id": "APA",
@@ -17019,7 +17019,7 @@
       "id": "APD",
       "latestDate": "2026-12-11",
       "path": "metrics/APD.json",
-      "bytes": 70983
+      "bytes": 70984
     },
     {
       "id": "AR",
@@ -17055,7 +17055,7 @@
       "id": "ASML",
       "latestDate": "2026-12-11",
       "path": "metrics/ASML.json",
-      "bytes": 72352
+      "bytes": 72351
     },
     {
       "id": "AVA",
@@ -17175,7 +17175,7 @@
       "id": "BLK",
       "latestDate": "2026-12-11",
       "path": "metrics/BLK.json",
-      "bytes": 71925
+      "bytes": 71926
     },
     {
       "id": "BMRN",
@@ -17277,13 +17277,13 @@
       "id": "CAT",
       "latestDate": "2026-12-11",
       "path": "metrics/CAT.json",
-      "bytes": 71253
+      "bytes": 71252
     },
     {
       "id": "CB",
       "latestDate": "2026-12-11",
       "path": "metrics/CB.json",
-      "bytes": 71165
+      "bytes": 71164
     },
     {
       "id": "CBOE",
@@ -17301,7 +17301,7 @@
       "id": "CCI",
       "latestDate": "2026-12-11",
       "path": "metrics/CCI.json",
-      "bytes": 68404
+      "bytes": 68405
     },
     {
       "id": "CDNS",
@@ -17361,7 +17361,7 @@
       "id": "CI",
       "latestDate": "2026-12-11",
       "path": "metrics/CI.json",
-      "bytes": 71162
+      "bytes": 71161
     },
     {
       "id": "CIEN",
@@ -17409,7 +17409,7 @@
       "id": "CMI",
       "latestDate": "2026-12-11",
       "path": "metrics/CMI.json",
-      "bytes": 70732
+      "bytes": 70731
     },
     {
       "id": "CMS",
@@ -17481,7 +17481,7 @@
       "id": "COR",
       "latestDate": "2026-12-11",
       "path": "metrics/COR.json",
-      "bytes": 71087
+      "bytes": 71086
     },
     {
       "id": "COST",
@@ -17517,7 +17517,7 @@
       "id": "CRM",
       "latestDate": "2026-12-11",
       "path": "metrics/CRM.json",
-      "bytes": 71439
+      "bytes": 71438
     },
     {
       "id": "CRWD",
@@ -17541,7 +17541,7 @@
       "id": "CSX",
       "latestDate": "2026-12-11",
       "path": "metrics/CSX.json",
-      "bytes": 68740
+      "bytes": 68739
     },
     {
       "id": "CTSH",
@@ -17583,7 +17583,7 @@
       "id": "DD",
       "latestDate": "2026-12-11",
       "path": "metrics/DD.json",
-      "bytes": 69475
+      "bytes": 69476
     },
     {
       "id": "DDOG",
@@ -17625,7 +17625,7 @@
       "id": "DIA",
       "latestDate": "2026-12-11",
       "path": "metrics/DIA.json",
-      "bytes": 71228
+      "bytes": 71225
     },
     {
       "id": "DIS",
@@ -17709,7 +17709,7 @@
       "id": "ECL",
       "latestDate": "2026-12-11",
       "path": "metrics/ECL.json",
-      "bytes": 70988
+      "bytes": 70987
     },
     {
       "id": "ED",
@@ -17745,7 +17745,7 @@
       "id": "ELV",
       "latestDate": "2026-12-11",
       "path": "metrics/ELV.json",
-      "bytes": 71069
+      "bytes": 71070
     },
     {
       "id": "EMB",
@@ -17763,7 +17763,7 @@
       "id": "EMR",
       "latestDate": "2026-12-11",
       "path": "metrics/EMR.json",
-      "bytes": 70941
+      "bytes": 70940
     },
     {
       "id": "ENSG",
@@ -17787,7 +17787,7 @@
       "id": "EQIX",
       "latestDate": "2026-12-11",
       "path": "metrics/EQIX.json",
-      "bytes": 71114
+      "bytes": 71112
     },
     {
       "id": "EQR",
@@ -17799,7 +17799,7 @@
       "id": "EQT",
       "latestDate": "2026-12-11",
       "path": "metrics/EQT.json",
-      "bytes": 68352
+      "bytes": 68351
     },
     {
       "id": "ERIE",
@@ -17817,7 +17817,7 @@
       "id": "ETN",
       "latestDate": "2026-12-11",
       "path": "metrics/ETN.json",
-      "bytes": 71214
+      "bytes": 71213
     },
     {
       "id": "ETR",
@@ -17877,7 +17877,7 @@
       "id": "FANG",
       "latestDate": "2026-12-11",
       "path": "metrics/FANG.json",
-      "bytes": 71210
+      "bytes": 71211
     },
     {
       "id": "FCX",
@@ -17889,7 +17889,7 @@
       "id": "FDX",
       "latestDate": "2026-12-11",
       "path": "metrics/FDX.json",
-      "bytes": 71158
+      "bytes": 71157
     },
     {
       "id": "FE",
@@ -17973,7 +17973,7 @@
       "id": "GE",
       "latestDate": "2026-12-11",
       "path": "metrics/GE.json",
-      "bytes": 71183
+      "bytes": 71182
     },
     {
       "id": "GGG",
@@ -17985,7 +17985,7 @@
       "id": "GILD",
       "latestDate": "2026-12-11",
       "path": "metrics/GILD.json",
-      "bytes": 70071
+      "bytes": 70072
     },
     {
       "id": "GIS",
@@ -18027,7 +18027,7 @@
       "id": "GOOGL",
       "latestDate": "2026-12-11",
       "path": "metrics/GOOGL.json",
-      "bytes": 72004
+      "bytes": 72005
     },
     {
       "id": "GOVT",
@@ -18093,7 +18093,7 @@
       "id": "HD",
       "latestDate": "2026-12-11",
       "path": "metrics/HD.json",
-      "bytes": 71252
+      "bytes": 71255
     },
     {
       "id": "HE",
@@ -18117,13 +18117,13 @@
       "id": "HLT",
       "latestDate": "2026-12-11",
       "path": "metrics/HLT.json",
-      "bytes": 71221
+      "bytes": 71220
     },
     {
       "id": "HON",
       "latestDate": "2026-12-11",
       "path": "metrics/HON.json",
-      "bytes": 71234
+      "bytes": 71235
     },
     {
       "id": "HP",
@@ -18183,7 +18183,7 @@
       "id": "HUM",
       "latestDate": "2026-12-11",
       "path": "metrics/HUM.json",
-      "bytes": 71094
+      "bytes": 71095
     },
     {
       "id": "HUN",
@@ -18195,7 +18195,7 @@
       "id": "HYG",
       "latestDate": "2026-12-11",
       "path": "metrics/HYG.json",
-      "bytes": 68972
+      "bytes": 68973
     },
     {
       "id": "IAU",
@@ -18213,13 +18213,13 @@
       "id": "IBM",
       "latestDate": "2026-12-11",
       "path": "metrics/IBM.json",
-      "bytes": 71262
+      "bytes": 71261
     },
     {
       "id": "ICE",
       "latestDate": "2026-12-11",
       "path": "metrics/ICE.json",
-      "bytes": 71216
+      "bytes": 71218
     },
     {
       "id": "ICF",
@@ -18279,7 +18279,7 @@
       "id": "INTU",
       "latestDate": "2026-12-11",
       "path": "metrics/INTU.json",
-      "bytes": 71141
+      "bytes": 71142
     },
     {
       "id": "IONS",
@@ -18327,7 +18327,7 @@
       "id": "ITW",
       "latestDate": "2026-12-11",
       "path": "metrics/ITW.json",
-      "bytes": 70886
+      "bytes": 70885
     },
     {
       "id": "IVZ",
@@ -18339,7 +18339,7 @@
       "id": "IWM",
       "latestDate": "2026-12-11",
       "path": "metrics/IWM.json",
-      "bytes": 72002
+      "bytes": 72001
     },
     {
       "id": "JACK",
@@ -18417,7 +18417,7 @@
       "id": "KLAC",
       "latestDate": "2026-12-11",
       "path": "metrics/KLAC.json",
-      "bytes": 69814
+      "bytes": 69815
     },
     {
       "id": "KMB",
@@ -18441,7 +18441,7 @@
       "id": "KO",
       "latestDate": "2026-12-11",
       "path": "metrics/KO.json",
-      "bytes": 68946
+      "bytes": 68945
     },
     {
       "id": "KSS",
@@ -18573,7 +18573,7 @@
       "id": "MCK",
       "latestDate": "2026-12-11",
       "path": "metrics/MCK.json",
-      "bytes": 70793
+      "bytes": 70787
     },
     {
       "id": "MCO",
@@ -18615,13 +18615,13 @@
       "id": "MET",
       "latestDate": "2026-12-11",
       "path": "metrics/MET.json",
-      "bytes": 68343
+      "bytes": 68342
     },
     {
       "id": "META",
       "latestDate": "2026-12-11",
       "path": "metrics/META.json",
-      "bytes": 71825
+      "bytes": 71826
     },
     {
       "id": "MGAM",
@@ -18681,7 +18681,7 @@
       "id": "MPC",
       "latestDate": "2026-12-11",
       "path": "metrics/MPC.json",
-      "bytes": 71215
+      "bytes": 71216
     },
     {
       "id": "MRK",
@@ -18705,7 +18705,7 @@
       "id": "MS",
       "latestDate": "2026-12-11",
       "path": "metrics/MS.json",
-      "bytes": 70484
+      "bytes": 70486
     },
     {
       "id": "MSFT",
@@ -18759,7 +18759,7 @@
       "id": "NEE",
       "latestDate": "2026-12-11",
       "path": "metrics/NEE.json",
-      "bytes": 68617
+      "bytes": 68618
     },
     {
       "id": "NEM",
@@ -18825,7 +18825,7 @@
       "id": "NSC",
       "latestDate": "2026-12-11",
       "path": "metrics/NSC.json",
-      "bytes": 70948
+      "bytes": 70950
     },
     {
       "id": "NSIT",
@@ -18879,7 +18879,7 @@
       "id": "NXPI",
       "latestDate": "2026-12-11",
       "path": "metrics/NXPI.json",
-      "bytes": 71234
+      "bytes": 71235
     },
     {
       "id": "NXRT",
@@ -19041,7 +19041,7 @@
       "id": "PEP",
       "latestDate": "2026-12-11",
       "path": "metrics/PEP.json",
-      "bytes": 71331
+      "bytes": 71333
     },
     {
       "id": "PFE",
@@ -19059,19 +19059,19 @@
       "id": "PG",
       "latestDate": "2026-12-11",
       "path": "metrics/PG.json",
-      "bytes": 71375
+      "bytes": 71373
     },
     {
       "id": "PGR",
       "latestDate": "2026-12-11",
       "path": "metrics/PGR.json",
-      "bytes": 71209
+      "bytes": 71207
     },
     {
       "id": "PH",
       "latestDate": "2026-12-11",
       "path": "metrics/PH.json",
-      "bytes": 70656
+      "bytes": 70655
     },
     {
       "id": "PINS",
@@ -19089,7 +19089,7 @@
       "id": "PLD",
       "latestDate": "2026-12-11",
       "path": "metrics/PLD.json",
-      "bytes": 71001
+      "bytes": 71002
     },
     {
       "id": "PLTR",
@@ -19101,13 +19101,13 @@
       "id": "PM",
       "latestDate": "2026-12-11",
       "path": "metrics/PM.json",
-      "bytes": 70670
+      "bytes": 70669
     },
     {
       "id": "PNC",
       "latestDate": "2026-12-11",
       "path": "metrics/PNC.json",
-      "bytes": 71202
+      "bytes": 71200
     },
     {
       "id": "PPG",
@@ -19137,7 +19137,7 @@
       "id": "PRU",
       "latestDate": "2026-12-11",
       "path": "metrics/PRU.json",
-      "bytes": 69915
+      "bytes": 69913
     },
     {
       "id": "PSA",
@@ -19167,13 +19167,13 @@
       "id": "QCOM",
       "latestDate": "2026-12-11",
       "path": "metrics/QCOM.json",
-      "bytes": 71499
+      "bytes": 71498
     },
     {
       "id": "QQQ",
       "latestDate": "2026-12-11",
       "path": "metrics/QQQ.json",
-      "bytes": 71982
+      "bytes": 71985
     },
     {
       "id": "QSR",
@@ -19215,7 +19215,7 @@
       "id": "REGN",
       "latestDate": "2026-12-11",
       "path": "metrics/REGN.json",
-      "bytes": 71041
+      "bytes": 71042
     },
     {
       "id": "RF",
@@ -19305,7 +19305,7 @@
       "id": "RTX",
       "latestDate": "2026-12-11",
       "path": "metrics/RTX.json",
-      "bytes": 70778
+      "bytes": 70777
     },
     {
       "id": "RYAN",
@@ -19329,7 +19329,7 @@
       "id": "SAP",
       "latestDate": "2026-12-11",
       "path": "metrics/SAP.json",
-      "bytes": 70946
+      "bytes": 70945
     },
     {
       "id": "SBUX",
@@ -19341,7 +19341,7 @@
       "id": "SCHW",
       "latestDate": "2026-12-11",
       "path": "metrics/SCHW.json",
-      "bytes": 68776
+      "bytes": 68775
     },
     {
       "id": "SDRL",
@@ -19407,7 +19407,7 @@
       "id": "SLB",
       "latestDate": "2026-12-11",
       "path": "metrics/SLB.json",
-      "bytes": 68775
+      "bytes": 68777
     },
     {
       "id": "SLG",
@@ -19497,7 +19497,7 @@
       "id": "SPG",
       "latestDate": "2026-12-11",
       "path": "metrics/SPG.json",
-      "bytes": 71101
+      "bytes": 71100
     },
     {
       "id": "SPGI",
@@ -19515,7 +19515,7 @@
       "id": "SPY",
       "latestDate": "2026-12-11",
       "path": "metrics/SPY.json",
-      "bytes": 72026
+      "bytes": 72025
     },
     {
       "id": "SRE",
@@ -19551,7 +19551,7 @@
       "id": "SYK",
       "latestDate": "2026-12-11",
       "path": "metrics/SYK.json",
-      "bytes": 71062
+      "bytes": 71061
     },
     {
       "id": "T",
@@ -19665,7 +19665,7 @@
       "id": "TRGP",
       "latestDate": "2026-12-11",
       "path": "metrics/TRGP.json",
-      "bytes": 70908
+      "bytes": 70907
     },
     {
       "id": "TRMB",
@@ -19773,7 +19773,7 @@
       "id": "UNH",
       "latestDate": "2026-12-11",
       "path": "metrics/UNH.json",
-      "bytes": 71371
+      "bytes": 71370
     },
     {
       "id": "UNM",
@@ -19785,7 +19785,7 @@
       "id": "UNP",
       "latestDate": "2026-12-11",
       "path": "metrics/UNP.json",
-      "bytes": 71227
+      "bytes": 71228
     },
     {
       "id": "UPS",
@@ -19797,7 +19797,7 @@
       "id": "URI",
       "latestDate": "2026-12-11",
       "path": "metrics/URI.json",
-      "bytes": 71051
+      "bytes": 71052
     },
     {
       "id": "USB",
@@ -19881,7 +19881,7 @@
       "id": "VLO",
       "latestDate": "2026-12-11",
       "path": "metrics/VLO.json",
-      "bytes": 71228
+      "bytes": 71227
     },
     {
       "id": "VMC",
@@ -19899,13 +19899,13 @@
       "id": "VNQ",
       "latestDate": "2026-12-11",
       "path": "metrics/VNQ.json",
-      "bytes": 68241
+      "bytes": 68242
     },
     {
       "id": "VOO",
       "latestDate": "2026-12-11",
       "path": "metrics/VOO.json",
-      "bytes": 71333
+      "bytes": 71334
     },
     {
       "id": "VOYA",
@@ -19923,13 +19923,13 @@
       "id": "VST",
       "latestDate": "2026-12-11",
       "path": "metrics/VST.json",
-      "bytes": 70546
+      "bytes": 70547
     },
     {
       "id": "VTI",
       "latestDate": "2026-12-11",
       "path": "metrics/VTI.json",
-      "bytes": 71236
+      "bytes": 71235
     },
     {
       "id": "VTR",
@@ -20019,7 +20019,7 @@
       "id": "WM",
       "latestDate": "2026-12-11",
       "path": "metrics/WM.json",
-      "bytes": 71187
+      "bytes": 71188
     },
     {
       "id": "WMB",
@@ -20049,7 +20049,7 @@
       "id": "XEL",
       "latestDate": "2026-12-11",
       "path": "metrics/XEL.json",
-      "bytes": 68264
+      "bytes": 68265
     },
     {
       "id": "XLB",
@@ -20085,7 +20085,7 @@
       "id": "XLK",
       "latestDate": "2026-12-11",
       "path": "metrics/XLK.json",
-      "bytes": 71412
+      "bytes": 71411
     },
     {
       "id": "XLP",
@@ -20163,7 +20163,7 @@
       "id": "ZTS",
       "latestDate": "2026-12-11",
       "path": "metrics/ZTS.json",
-      "bytes": 70667
+      "bytes": 70668
     }
   ],
   "sidecars": [
@@ -20184,13 +20184,13 @@
     },
     {
       "name": "us_index_history.json",
-      "bytes": 279340,
-      "sha256": "49936cba830ef384fd003a3c1b1aeae803a43ab30874f437c46fa60020c7e2cf"
+      "bytes": 279339,
+      "sha256": "c05a1630433db6adfc9b9c2f048acf4aea5df12812deb859960b29a52f2f2f64"
     },
     {
       "name": "us_options_wall.json",
       "bytes": 3567,
-      "sha256": "531e03e076489a7287de0b6c32c8c7a0d259c24195b0560a186f4ac3169968e8"
+      "sha256": "58e25464c14f5c68b50554cf44f5b4fef1d498e46b738a279676c8a3ff42ad63"
     },
     {
       "name": "us_stock_directory.json",
@@ -20198,5 +20198,5 @@
       "sha256": "660cb3aaa5429e4a8d4a2ef1e8c89739714410b3ccdb572ab425a543589923ba"
     }
   ],
-  "bundleBytes": 81266354
+  "bundleBytes": 81266311
 }
